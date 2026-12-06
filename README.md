@@ -77,3 +77,5 @@ To get colors and syntax support for `.miku` files:
     -   **Linux / macOS**: `~/.vscode/extensions/`
 -   Restart VS Code (or press `Ctrl + Shift + P` and run **`Developer: Reload Window`**).
 -   If you use another IDE, just search the extension folder and paste **`miku-theme`** folder there.
+
+<3
